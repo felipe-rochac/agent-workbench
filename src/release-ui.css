@@ -1,0 +1,9 @@
+.worktree-label { display: block; color: var(--muted); font-size: 9px; font-weight: 400; }
+.project-filters .cleanup-toggle { flex: 0 1 auto; }
+.resource-flags { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; color: var(--muted); font-size: 10px; }
+.resource-flags span { display: inline-flex; gap: 4px; align-items: center; }
+.resource-list .resource-flags { grid-column: 2 / -1; margin-bottom: 0; }
+.copy-locations { margin: 0 24px 20px; border-block: 1px solid var(--line); padding: 14px 0; }
+.copy-locations h3 { font-size: 11px; margin-bottom: 9px; }
+.copy-locations button { display: flex; gap: 8px; text-align: left; width: 100%; padding: 7px 0; color: var(--muted); font-size: 11px; }
+.copy-locations small { display: block; overflow-wrap: anywhere; font-size: 10px; margin-top: 4px; }

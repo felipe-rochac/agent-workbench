@@ -1,0 +1,172 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "e4c6bd7ad1d82aff918fbb2db510b7aa491acd39aaf867ad08803bf6d1784da7",
+    "bytes": 161
+  },
+  {
+    "path": "package.json",
+    "sha256": "f183f98a0f264ee9e5ba2e86eb9aa2c64798d6986e789f7829e8d5624ebcbc49",
+    "bytes": 1321
+  },
+  {
+    "path": "package-lock.json",
+    "sha256": "6946634ba8007b7c603de1f32c78c6e876f3b2d14494b328382f7ef4ffde36cd",
+    "bytes": 128776
+  },
+  {
+    "path": "index.html",
+    "sha256": "c1ac732731b811497f89cab76a9a925e86455a2e6e0e29db926a810028af3ca0",
+    "bytes": 543
+  },
+  {
+    "path": "tsconfig.json",
+    "sha256": "b43c21c047028a1f228d611139b5231ff75b95c65316438b52265c6f91ddd776",
+    "bytes": 478
+  },
+  {
+    "path": "vite.config.ts",
+    "sha256": "7932804ac37b683635ebcb0ecebe4450481c6f5a9ca5dc5ff9080d85b8b86aa9",
+    "bytes": 132
+  },
+  {
+    "path": "playwright.config.ts",
+    "sha256": "a13775c5ed10440337ce28b97cd0734e181e961417ee231457c050efd38d4c87",
+    "bytes": 322
+  },
+  {
+    "path": "README.md",
+    "sha256": "490c52287b8bc2f6cbf1d9b957484c8894e7082f1bb41541b9f01d8ef436ecb4",
+    "bytes": 7608
+  },
+  {
+    "path": "LICENSE",
+    "sha256": "a518e50a010c14724eadc8c578274e1568ba84599b38917b9fc3afe9681dfba9",
+    "bytes": 1063
+  },
+  {
+    "path": "SECURITY.md",
+    "sha256": "444b1f1f04a2d00bf3b191dd55836acd6e1b0a2e04ae4cab5ad703c7b5c15b90",
+    "bytes": 1940
+  },
+  {
+    "path": "CONTRIBUTING.md",
+    "sha256": "7214246d871a379a6cea6baf4d334b035fc282081a5d04e4e3a06d8d572bcce9",
+    "bytes": 1034
+  },
+  {
+    "path": "CHANGELOG.md",
+    "sha256": "38ac38135fb82e9edca4ae70ba06a761211a220c7f14053d0e703d9b4a3bb871",
+    "bytes": 839
+  },
+  {
+    "path": "THIRD_PARTY_NOTICES.md",
+    "sha256": "07e22227d96e71e62549ce2549d164560e68c214e35ec772bf53e5ad1f0713e5",
+    "bytes": 1050
+  },
+  {
+    "path": "src/App.tsx",
+    "sha256": "395cdeb6a3b8859040a578a7d0892054d6363ce15592e6396dc932b8f93426ff",
+    "bytes": 37428
+  },
+  {
+    "path": "src/ThemeControl.tsx",
+    "sha256": "1153f17fa4d5b35372177d39542c9d550ef05fab8c3de374f6b0e7b712ffde01",
+    "bytes": 1623
+  },
+  {
+    "path": "src/main.tsx",
+    "sha256": "b9dd24521a1fa94d5e18daae71f9866b35cbc647e5e0807ff61e6a707d4554ba",
+    "bytes": 458
+  },
+  {
+    "path": "src/release-ui.css",
+    "sha256": "f3f5c3ecb419c7a84b4e59c222540f387677acb03208230874f0662e80ed4c80",
+    "bytes": 809
+  },
+  {
+    "path": "src/styles.css",
+    "sha256": "14935b57c287f999aa330ce60ee010d1d3ddedd00aa1a1facb38a122247c42d7",
+    "bytes": 30419
+  },
+  {
+    "path": "src/theme.css",
+    "sha256": "5414328963d74e75e9f49eda13756005e4565cdfa430e78c2d78b926a2c51e60",
+    "bytes": 5120
+  },
+  {
+    "path": "src/tokens.css",
+    "sha256": "582a4f3fec065b800c1762d7f09185d52191bed3bf86007c0bddea80b2acfb6e",
+    "bytes": 409
+  },
+  {
+    "path": "src/types.ts",
+    "sha256": "b3105e8a13806a091f41dc3bd23eb328c7fda300c62a568f860e3537ca96e45e",
+    "bytes": 1433
+  },
+  {
+    "path": "server/app.mjs",
+    "sha256": "c4e57b594d7909527325e5b2fa37350de0a3bb9687b2d55617e98992627fbc2c",
+    "bytes": 3215
+  },
+  {
+    "path": "server/app.test.mjs",
+    "sha256": "db17348ea1a4fd5cf903be33edd87157821a67832ced536e7ca8464ce7acedfb",
+    "bytes": 2270
+  },
+  {
+    "path": "server/index.mjs",
+    "sha256": "c42269fab42ed90e38a269dbdd2d0e4e95b4b5190690c4f2279b352b2477b4ed",
+    "bytes": 1765
+  },
+  {
+    "path": "server/library.mjs",
+    "sha256": "dcfee9285fca4efd756a3d954cc8113dbbf45c12e9646a14546546d2f756a15e",
+    "bytes": 24256
+  },
+  {
+    "path": "server/library.test.mjs",
+    "sha256": "03a7872bedc88f512b4fa3ec7bcf2ea89131d6e7aa59e09f01afde571a0ed765",
+    "bytes": 14648
+  },
+  {
+    "path": "public/workbench.svg",
+    "sha256": "9fe041294d4f226f2d9e062a2c01df7eebe4fa2d0ed2ab248e7d0e9afd29af81",
+    "bytes": 270
+  },
+  {
+    "path": "tests/workbench.spec.ts",
+    "sha256": "8ac9656241490bfc07d1b85e991c73f18d3b88dac5b063ea7adddae6ac80788a",
+    "bytes": 17423
+  },
+  {
+    "path": "scripts/demo.mjs",
+    "sha256": "d1b8f3a5acb843fdfbab2228b2edaa6ebe979a988aaf2dfdb3abb9a77f622c3c",
+    "bytes": 2106
+  },
+  {
+    "path": "scripts/release.mjs",
+    "sha256": "b3399892e359e483b29c72298495685e96c7f56f09ea15714ab19e943a4285c9",
+    "bytes": 4397
+  },
+  {
+    "path": "scripts/release.test.mjs",
+    "sha256": "84263348ea448744cdcfc3f559037d8633c4bacd9341cd0f3c5fb0cdef3f5146",
+    "bytes": 938
+  },
+  {
+    "path": "docs/RELEASING.md",
+    "sha256": "03f275eacce7d7e3b2488c31540f37868dcea7046ad52aeb59de3301788d12a2",
+    "bytes": 2021
+  },
+  {
+    "path": ".github/dependabot.yml",
+    "sha256": "c43465b3119f99108851326a2d9bdf4c56b391626644554c4f43024300e78c9a",
+    "bytes": 192
+  },
+  {
+    "path": ".github/workflows/ci.yml",
+    "sha256": "b5d1bb9f43a2f593053803486a9ef0e4f4960323f4460e8559f46cb03774dc6f",
+    "bytes": 611
+  }
+]

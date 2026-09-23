@@ -1,0 +1,22 @@
+:root {
+  color-scheme: light;
+  --canvas: #f7f8fa;
+  --ink: #34483c;
+  --muted: #718077;
+  --line: #e5e9e6;
+  --green: #17765d;
+  --green-pale: #eaf3ee;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --canvas: #18191b;
+  --ink: #e7e9e8;
+  --muted: #b0b8b4;
+  --line: #363b39;
+  --green: #7ad9b5;
+  --green-pale: #233d33;
+  --surface: #222426;
+  --surface-raised: #2b2e30;
+  --surface-inset: #1c1e20;
+}

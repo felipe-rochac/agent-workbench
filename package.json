@@ -1,0 +1,41 @@
+{
+  "name": "agent-workbench",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Local-first project and global resource manager for GitHub Copilot customizations",
+  "license": "MIT",
+  "engines": { "node": ">=22.12.0" },
+  "type": "module",
+  "scripts": {
+    "dev": "node server/index.mjs",
+    "build": "tsc -b && vite build",
+    "start": "node server/index.mjs --production",
+    "test": "node --test server/*.test.mjs scripts/*.test.mjs",
+    "test:ui": "playwright test",
+    "check": "npm test && npm run build && npm run test:ui && npm run release:check",
+    "release:check": "node scripts/release.mjs",
+    "release:prepare": "npm run check && node scripts/release.mjs --export",
+    "demo": "node scripts/demo.mjs"
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^5.2.8",
+    "@fontsource/space-grotesk": "^5.2.10",
+    "express": "^5.1.0",
+    "jsonc-parser": "^3.3.1",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-markdown": "^10.1.0",
+    "yaml": "^2.8.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.0"
+  }
+}
